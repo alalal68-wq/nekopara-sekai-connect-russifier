@@ -1,0 +1,1705 @@
+{
+  "meta": {
+    "game": "NEKOPARA Sekai Connect",
+    "total": 242,
+    "translated": 220,
+    "untranslated": 22,
+    "coverage_percent": 90.91
+  },
+  "entries": [
+    {
+      "original": "Stories",
+      "translation": "Истории",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Bonds",
+      "translation": "Связи",
+      "context": "",
+      "category": "story",
+      "status": "translated"
+    },
+    {
+      "original": "Soleil",
+      "translation": "Солей",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Trip",
+      "translation": "Путешествие",
+      "context": "",
+      "category": "story",
+      "status": "translated"
+    },
+    {
+      "original": "Menu",
+      "translation": "Меню",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Nekos",
+      "translation": "Нэко",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "10 Free Draws",
+      "translation": "10 бесплатных призывов",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Inquiries",
+      "translation": "Обращения",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Notations",
+      "translation": "Заметки",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "Invitation Code",
+      "translation": "Код приглашения",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Title Screen",
+      "translation": "Титульный экран",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Help",
+      "translation": "Помощь",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Friend",
+      "translation": "Друг",
+      "context": "",
+      "category": "friends",
+      "status": "translated"
+    },
+    {
+      "original": "Ranking",
+      "translation": "Рейтинг",
+      "context": "",
+      "category": "quests",
+      "status": "translated"
+    },
+    {
+      "original": "Link Account",
+      "translation": "Привязать аккаунт",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Items",
+      "translation": "Предметы",
+      "context": "",
+      "category": "store",
+      "status": "translated"
+    },
+    {
+      "original": "Exchange",
+      "translation": "Обмен",
+      "context": "",
+      "category": "store",
+      "status": "translated"
+    },
+    {
+      "original": "Present Code",
+      "translation": "Код подарка",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Options",
+      "translation": "Настройки",
+      "context": "",
+      "category": "settings",
+      "status": "translated"
+    },
+    {
+      "original": "Edit Team",
+      "translation": "Изменить команду",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Shop",
+      "translation": "Магазин",
+      "context": "",
+      "category": "store",
+      "status": "translated"
+    },
+    {
+      "original": "Memory Board",
+      "translation": "Доска воспоминаний",
+      "context": "",
+      "category": "story",
+      "status": "translated"
+    },
+    {
+      "original": "Quests",
+      "translation": "Задания",
+      "context": "",
+      "category": "quests",
+      "status": "translated"
+    },
+    {
+      "original": "Notices",
+      "translation": "Уведомления",
+      "context": "",
+      "category": "system",
+      "status": "translated"
+    },
+    {
+      "original": "Issues",
+      "translation": "Проблемы",
+      "context": "",
+      "category": "system",
+      "status": "translated"
+    },
+    {
+      "original": "Maintenance",
+      "translation": "Техобслуживание",
+      "context": "",
+      "category": "system",
+      "status": "translated"
+    },
+    {
+      "original": "Fraise",
+      "translation": "Фрэз",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Friends:",
+      "translation": "Друзья:",
+      "context": "",
+      "category": "friends",
+      "status": "translated"
+    },
+    {
+      "original": "Delete Friend",
+      "translation": "Удалить друга",
+      "context": "",
+      "category": "friends",
+      "status": "translated"
+    },
+    {
+      "original": "Add Friend",
+      "translation": "Добавить друга",
+      "context": "",
+      "category": "friends",
+      "status": "translated"
+    },
+    {
+      "original": "Send/Receive All",
+      "translation": "Отправить/получить все",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Requests:",
+      "translation": "Запросы:",
+      "context": "",
+      "category": "quests",
+      "status": "translated"
+    },
+    {
+      "original": "Deny All",
+      "translation": "Отклонить все",
+      "context": "",
+      "category": "friends",
+      "status": "translated"
+    },
+    {
+      "original": "Accept All",
+      "translation": "Принять все",
+      "context": "",
+      "category": "friends",
+      "status": "translated"
+    },
+    {
+      "original": "Limited-Time Price!",
+      "translation": "Цена ограничена по времени!",
+      "context": "",
+      "category": "store",
+      "status": "translated"
+    },
+    {
+      "original": "You do not have any friends yet.",
+      "translation": "У вас пока нет друзей.",
+      "context": "",
+      "category": "friends",
+      "status": "translated"
+    },
+    {
+      "original": "You have no friend requests.",
+      "translation": "У вас нет запросов в друзья.",
+      "context": "",
+      "category": "quests",
+      "status": "translated"
+    },
+    {
+      "original": "Store",
+      "translation": "Магазин",
+      "context": "",
+      "category": "store",
+      "status": "translated"
+    },
+    {
+      "original": "Purchase Furniture",
+      "translation": "Покупка мебели",
+      "context": "",
+      "category": "store",
+      "status": "translated"
+    },
+    {
+      "original": "Gift Display Shelf 2 (Soleil)",
+      "translation": "Полка для подарков 2 (Солей)",
+      "context": "",
+      "category": "store",
+      "status": "translated"
+    },
+    {
+      "original": "Food",
+      "translation": "Еда",
+      "context": "",
+      "category": "store",
+      "status": "translated"
+    },
+    {
+      "original": "Drinks",
+      "translation": "Напитки",
+      "context": "",
+      "category": "store",
+      "status": "translated"
+    },
+    {
+      "original": "Sweets",
+      "translation": "Сладости",
+      "context": "",
+      "category": "store",
+      "status": "translated"
+    },
+    {
+      "original": "Customer Service",
+      "translation": "Обслуживание клиентов",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Stock",
+      "translation": "В наличии",
+      "context": "",
+      "category": "store",
+      "status": "translated"
+    },
+    {
+      "original": "Purchase",
+      "translation": "Купить",
+      "context": "",
+      "category": "store",
+      "status": "translated"
+    },
+    {
+      "original": "Sales Period",
+      "translation": "Период распродажи",
+      "context": "",
+      "category": "store",
+      "status": "translated"
+    },
+    {
+      "original": "Good evening.",
+      "translation": "Добрый вечер.",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "Notice",
+      "translation": "Уведомление",
+      "context": "",
+      "category": "system",
+      "status": "translated"
+    },
+    {
+      "original": "For Minors",
+      "translation": "Для несовершеннолетних",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "If minors wish to purchase this paid content, please be sure to obtain consent from a legal guardian, such as a parent, before making any purchases.",
+      "translation": "Если несовершеннолетние хотят приобрести этот платный контент, обязательно получите согласие законного опекуна, например родителя, перед совершением покупок.",
+      "context": "",
+      "category": "store",
+      "status": "translated"
+    },
+    {
+      "original": "Rank",
+      "translation": "Ранг",
+      "context": "",
+      "category": "quests",
+      "status": "translated"
+    },
+    {
+      "original": "Player ID",
+      "translation": "ID игрока",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "World",
+      "translation": "Мир",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Highest Rating",
+      "translation": "Высший рейтинг",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Total Rating",
+      "translation": "Общий рейтинг",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Affiliated Club",
+      "translation": "Клуб",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Comment",
+      "translation": "Комментарий",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Protagonist Name",
+      "translation": "Имя главного героя",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Birthday",
+      "translation": "День рождения",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Home Settings",
+      "translation": "Настройки дома",
+      "context": "",
+      "category": "settings",
+      "status": "translated"
+    },
+    {
+      "original": "Login Bonus",
+      "translation": "Бонус за вход",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Cancel",
+      "translation": "Отмена",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "OK",
+      "translation": "ОК",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Back",
+      "translation": "Назад",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Close",
+      "translation": "Закрыть",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Yes",
+      "translation": "Да",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "No",
+      "translation": "Нет",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "Settings",
+      "translation": "Настройки",
+      "context": "",
+      "category": "settings",
+      "status": "translated"
+    },
+    {
+      "original": "Loading",
+      "translation": "Загрузка",
+      "context": "",
+      "category": "loading",
+      "status": "translated"
+    },
+    {
+      "original": "Retry",
+      "translation": "Повторить",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Error",
+      "translation": "Ошибка",
+      "context": "",
+      "category": "system",
+      "status": "translated"
+    },
+    {
+      "original": "Skip",
+      "translation": "Пропустить",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Auto",
+      "translation": "Авто",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "New Game",
+      "translation": "Новая игра",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Continue",
+      "translation": "Продолжить",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Confirm",
+      "translation": "Подтвердить",
+      "context": "",
+      "category": "system",
+      "status": "translated"
+    },
+    {
+      "original": "Next",
+      "translation": "Далее",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Previous",
+      "translation": "Назад",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Save",
+      "translation": "Сохранить",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Delete",
+      "translation": "Удалить",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Edit",
+      "translation": "Изменить",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Search",
+      "translation": "Поиск",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Select",
+      "translation": "Выбрать",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "All",
+      "translation": "Все",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "None",
+      "translation": "Нет",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "Ame",
+      "translation": "Амэ",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Azuki",
+      "translation": "Адзуки",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Chocola",
+      "translation": "Шокола",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Cinnamon",
+      "translation": "Синнамон",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Coconut",
+      "translation": "Кокос",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Donut",
+      "translation": "Донат",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Hana",
+      "translation": "Хана",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Hime",
+      "translation": "Химэ",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Kiku",
+      "translation": "Кику",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Kuro",
+      "translation": "Куро",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Kurumi",
+      "translation": "Куруми",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Licorice",
+      "translation": "Лакрица",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Luna",
+      "translation": "Луна",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Maple",
+      "translation": "Мэйпл",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Mikan",
+      "translation": "Микан",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Mimi",
+      "translation": "Мими",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Muffin",
+      "translation": "Маффин",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Mugi",
+      "translation": "Муги",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Natsu",
+      "translation": "Нацу",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Rin",
+      "translation": "Рин",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Ringo",
+      "translation": "Ринго",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Sakura",
+      "translation": "Сакура",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Sora",
+      "translation": "Сора",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Sumomo",
+      "translation": "Сумомо",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Suzu",
+      "translation": "Судзу",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Vanilla",
+      "translation": "Ванилла",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Yuki",
+      "translation": "Юки",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Yuri",
+      "translation": "Юри",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Yuzuha",
+      "translation": "Юдзуха",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Affiliation",
+      "translation": "Принадлежность",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Clubs",
+      "translation": "Клубы",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Comm Mode",
+      "translation": "Режим общения",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Concert",
+      "translation": "Концерт",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Contest",
+      "translation": "Конкурс",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Event",
+      "translation": "Событие",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Event Stories",
+      "translation": "Истории событий",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Gift Quests",
+      "translation": "Задания подарков",
+      "context": "",
+      "category": "store",
+      "status": "translated"
+    },
+    {
+      "original": "Individual",
+      "translation": "Индивидуальный",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Main",
+      "translation": "Главное",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Main Quest",
+      "translation": "Главное задание",
+      "context": "",
+      "category": "quests",
+      "status": "translated"
+    },
+    {
+      "original": "Main Story",
+      "translation": "Главная история",
+      "context": "",
+      "category": "story",
+      "status": "translated"
+    },
+    {
+      "original": "Movies",
+      "translation": "Фильмы",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Mystery House",
+      "translation": "Дом загадок",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Neko Stories",
+      "translation": "Истории нэко",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Nekos Youth Academy",
+      "translation": "Академия юности нэко",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "No Matching Nekos",
+      "translation": "Нет подходящих нэко",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "No movies",
+      "translation": "Нет фильмов",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "Parttime",
+      "translation": "Подработка",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Profile",
+      "translation": "Профиль",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Stills",
+      "translation": "Кадры",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Switch Display",
+      "translation": "Переключить отображение",
+      "context": "",
+      "category": "settings",
+      "status": "translated"
+    },
+    {
+      "original": "Tap to Enter",
+      "translation": "Нажмите, чтобы войти",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Total Neko Rank",
+      "translation": "Общий рейтинг нэко",
+      "context": "",
+      "category": "quests",
+      "status": "translated"
+    },
+    {
+      "original": "VR Cat Tower",
+      "translation": "VR Кошачья башня",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "World Cruise",
+      "translation": "Мировой круиз",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Campaign Now On",
+      "translation": "Идёт кампания",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "Clear conditions to unlock.",
+      "translation": "Условия разблокировки.",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "Currently Owned:",
+      "translation": "Сейчас имеется:",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "COMING",
+      "translation": "СКОРО",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "SOON",
+      "translation": "СКОРО",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Send",
+      "translation": "Отправить",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "home",
+      "translation": "дом",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "back",
+      "translation": "назад",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "And that...hehe, makes me really happy♪",
+      "translation": "И это... хи-хи, меня это очень радует♪",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "ask me for anything, okay?",
+      "translation": "проси меня о чём угодно, ладно?",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "be more useful to you,",
+      "translation": "быть тебе полезнее,",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "I’ll support you with everything I have!",
+      "translation": "Я поддержу тебя изо всех сил!",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "I’m going to do my best to",
+      "translation": "Я постараюсь изо всех сил, чтобы",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Master, so... hee hee,",
+      "translation": "Хозяин, так что... хи-хи,",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "Uniforms are mysterious. When I wear one, I feel motivated somehow♪",
+      "translation": "Форма — загадочная вещь. Когда я её надеваю, мне почему-то хочется стараться♪",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "When I wear Soleil’s uniform it makes me feel like I’m part of the family.",
+      "translation": "Когда я надеваю форму Солей, я чувствую себя частью семьи.",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "You can look back on the journey you’ve taken around the world.",
+      "translation": "Здесь можно вспомнить путешествие по всему миру.",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "You can look back on your memories with the Nekos.",
+      "translation": "Здесь можно вспомнить воспоминания с нэко.",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "Onii... no, I mean Master!",
+      "translation": "Онии... нет, я имею в виду, Хозяин!",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "I almost called you",
+      "translation": "Я чуть не назвала тебя",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Onii-san, even though",
+      "translation": "Онии-сан, хотя",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "we’re working right now.",
+      "translation": "мы сейчас работаем.",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "Accessory",
+      "translation": "Аксессуар",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Awakening",
+      "translation": "Пробуждение",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Enhance",
+      "translation": "Улучшение",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Equipped",
+      "translation": "Надето",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Floor",
+      "translation": "Этаж",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Food Trucks",
+      "translation": "Фургоны с едой",
+      "context": "",
+      "category": "store",
+      "status": "translated"
+    },
+    {
+      "original": "Hold to Fast Level Up",
+      "translation": "Удерживайте для быстрого повышения уровня",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Limit Break",
+      "translation": "Преодоление предела",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Lv",
+      "translation": "Ур.",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Placed",
+      "translation": "Размещено",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Sell",
+      "translation": "Продать",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Skill Level Cap",
+      "translation": "Максимум уровня навыка",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Skills",
+      "translation": "Навыки",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Special",
+      "translation": "Особый",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Stats",
+      "translation": "Характеристики",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Synthesis",
+      "translation": "Синтез",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "uniform",
+      "translation": "форма",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Use Item",
+      "translation": "Использовать предмет",
+      "context": "",
+      "category": "store",
+      "status": "translated"
+    },
+    {
+      "original": "Your Total Rating:",
+      "translation": "Ваш общий рейтинг:",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Select the Accessory you want to [Synthesize] or [Enhance].",
+      "translation": "Выберите аксессуар, который хотите [синтезировать] или [улучшить].",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "Ackee",
+      "translation": "Аки",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Ak dut",
+      "translation": "Акдут",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Bavarois",
+      "translation": "Баваруа",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Brownie",
+      "translation": "Брауни",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Cannelé",
+      "translation": "Каннеле",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Carambola",
+      "translation": "Карамбола",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Chamoe",
+      "translation": "Чамоэ",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Churro",
+      "translation": "Чурро",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Cookie",
+      "translation": "Куки",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Fengli",
+      "translation": "Фэнли",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Fig",
+      "translation": "Фиг",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Karin",
+      "translation": "Карин",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Lamud",
+      "translation": "Ламуд",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Marmelo",
+      "translation": "Мармело",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Mayumi",
+      "translation": "Маюми",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Miracle",
+      "translation": "Миракл",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Mulan",
+      "translation": "Мулан",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Natsume",
+      "translation": "Нацумэ",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Palmyra",
+      "translation": "Пальмира",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Paramita",
+      "translation": "Парамита",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Pawpaw",
+      "translation": "Паупау",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Sablé",
+      "translation": "Сабле",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Saffron",
+      "translation": "Сафран",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Sorbet",
+      "translation": "Сорбет",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Souffle",
+      "translation": "Суфле",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Tsubaki",
+      "translation": "Цубаки",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Yasamin",
+      "translation": "Ясамин",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Awakening Stage",
+      "translation": "Стадия пробуждения",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Details",
+      "translation": "Подробности",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "In Deck",
+      "translation": "В команде",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Level Cap",
+      "translation": "Максимум уровня",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Level Enhancement",
+      "translation": "Повышение уровня",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Remove All",
+      "translation": "Убрать все",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Select the skill you want to enhance.",
+      "translation": "Выберите навык, который хотите улучшить.",
+      "context": "",
+      "category": "dialogue",
+      "status": "translated"
+    },
+    {
+      "original": "Set Effects",
+      "translation": "Эффекты набора",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Skill Level Up",
+      "translation": "Повышение уровня навыка",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "Kitchen",
+      "translation": "Кухня",
+      "context": "",
+      "category": "interface",
+      "status": "translated"
+    },
+    {
+      "original": "<size=24>Fraise</size>",
+      "translation": "",
+      "context": "",
+      "category": "interface",
+      "status": "untranslated"
+    },
+    {
+      "original": "<size=19>uniform</size>",
+      "translation": "",
+      "context": "",
+      "category": "interface",
+      "status": "untranslated"
+    },
+    {
+      "original": "<size=20>Lv.2</size>",
+      "translation": "",
+      "context": "",
+      "category": "dialogue",
+      "status": "untranslated"
+    },
+    {
+      "original": "<size=24>Donut</size>",
+      "translation": "",
+      "context": "",
+      "category": "interface",
+      "status": "untranslated"
+    },
+    {
+      "original": "<size=20>Lv.1</size>",
+      "translation": "",
+      "context": "",
+      "category": "dialogue",
+      "status": "untranslated"
+    },
+    {
+      "original": "<size=24>Licorice</size>",
+      "translation": "",
+      "context": "",
+      "category": "interface",
+      "status": "untranslated"
+    },
+    {
+      "original": "<size=24>Sora</size>",
+      "translation": "",
+      "context": "",
+      "category": "interface",
+      "status": "untranslated"
+    },
+    {
+      "original": "<size=24>Mimi</size>",
+      "translation": "",
+      "context": "",
+      "category": "interface",
+      "status": "untranslated"
+    },
+    {
+      "original": "<size=24>Luna</size>",
+      "translation": "",
+      "context": "",
+      "category": "interface",
+      "status": "untranslated"
+    },
+    {
+      "original": "<size=24>Yuki</size>",
+      "translation": "",
+      "context": "",
+      "category": "interface",
+      "status": "untranslated"
+    },
+    {
+      "original": "<size=24>Suzu</size>",
+      "translation": "",
+      "context": "",
+      "category": "interface",
+      "status": "untranslated"
+    },
+    {
+      "original": "<size=24>Kuro</size>",
+      "translation": "",
+      "context": "",
+      "category": "interface",
+      "status": "untranslated"
+    },
+    {
+      "original": "<size=24>Natsu</size>",
+      "translation": "",
+      "context": "",
+      "category": "interface",
+      "status": "untranslated"
+    },
+    {
+      "original": "<size=24>Mugi</size>",
+      "translation": "",
+      "context": "",
+      "category": "interface",
+      "status": "untranslated"
+    },
+    {
+      "original": "<size=24>Rin</size>",
+      "translation": "",
+      "context": "",
+      "category": "interface",
+      "status": "untranslated"
+    },
+    {
+      "original": "<size=24>Ame</size>",
+      "translation": "",
+      "context": "",
+      "category": "interface",
+      "status": "untranslated"
+    },
+    {
+      "original": "Lv.1",
+      "translation": "",
+      "context": "",
+      "category": "dialogue",
+      "status": "untranslated"
+    },
+    {
+      "original": "<size=24>Yuri</size>",
+      "translation": "",
+      "context": "",
+      "category": "interface",
+      "status": "untranslated"
+    },
+    {
+      "original": "<size=24>Hana</size>",
+      "translation": "",
+      "context": "",
+      "category": "interface",
+      "status": "untranslated"
+    },
+    {
+      "original": "<size=24>Hime</size>",
+      "translation": "",
+      "context": "",
+      "category": "interface",
+      "status": "untranslated"
+    },
+    {
+      "original": "<size=24>Kiku</size>",
+      "translation": "",
+      "context": "",
+      "category": "interface",
+      "status": "untranslated"
+    },
+    {
+      "original": "<size=24>Muffin</size>",
+      "translation": "",
+      "context": "",
+      "category": "interface",
+      "status": "untranslated"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "game": "NEKOPARA Sekai Connect",
+    "note": "Глоссарий терминов и имён. Заполняется по мере сбора строк. Не выдумывайте имена — добавляйте только реально встреченные."
+  },
+  "characters": {
+    "Fraise": "Фрэз"
+  },
+  "locations": {
+    "Soleil": "Солей",
+    "Trip": "Путешествие",
+    "La Soleil": "Ла Солей"
+  },
+  "terms": {
+    "Shop": "Магазин",
+    "Store": "Магазин",
+    "Quests": "Задания",
+    "Bonds": "Связи",
+    "Stories": "Истории",
+    "Nekos": "Нэко",
+    "Memory Board": "Доска воспоминаний",
+    "Edit Team": "Изменить команду",
+    "Ranking": "Рейтинг",
+    "Exchange": "Обмен",
+    "Items": "Предметы",
+    "Stock": "В наличии",
+    "Purchase": "Купить",
+    "Sales Period": "Период распродажи",
+    "Neko Rank": "Ранг нэко",
+    "Neko Mission": "Миссия нэко",
+    "Cat Breed": "Порода кошки",
+    "Voices": "Голоса",
+    "Animation": "Анимация",
+    "Missions": "Миссии",
+    "Gems": "Самоцветы",
+    "Draw": "Призыв",
+    "Rates": "Шансы",
+    "Featured": "Избранные",
+    "Feeling Crystal": "Кристалл чувств",
+    "Feeling Fragment": "Осколок чувств",
+    "Feeling Sand": "Песок чувств",
+    "Neko Pieces": "Фрагменты нэко",
+    "Staff Room": "Комната персонала",
+    "Order System": "Система заказов",
+    "Buffer": "Бафер",
+    "Debuffer": "Дебафер",
+    "Healer": "Целитель",
+    "Rarity": "Редкость",
+    "Pass": "Пропуск"
+  }
+}

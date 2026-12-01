@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "game": "NEKOPARA Sekai Connect",
+    "purpose": "Собранные игровые строки (режим извлечения). Заполните поле translation и переместите готовые записи в Russian.json.",
+    "encoding": "UTF-8"
+  },
+  "entries": []
+}

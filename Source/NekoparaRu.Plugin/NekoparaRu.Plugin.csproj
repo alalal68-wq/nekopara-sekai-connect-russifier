@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>NekoparaRu.Plugin</AssemblyName>
+    <RootNamespace>NekoparaRu.Plugin</RootNamespace>
+    <Version>1.0.0</Version>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <Deterministic>true</Deterministic>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <NoWarn>CS0649;CS0169;CS0436</NoWarn>
+  </PropertyGroup>
+
+  <!-- Ядро BepInEx (каталог lib) и сгенерированные interop-сборки игры (каталог refs).
+       Оба каталога заполняются скриптом build_plugin.ps1. -->
+  <ItemGroup>
+    <Reference Include="..\..\lib\*.dll">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="..\..\refs\*.dll">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\NekoparaRu.Core\NekoparaRu.Core.csproj" />
+  </ItemGroup>
+
+</Project>

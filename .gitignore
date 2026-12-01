@@ -1,0 +1,39 @@
+# --- Артефакты сборки ---
+Build/
+NEKOPARA_ru_INSTALL/
+NEKOPARA_ru_INSTALL_EXTRACTOR/
+Backup_Ru/
+*.dll
+*.exe
+*.obj
+*.lib
+*.exp
+*.pdb
+lib/
+refs/
+
+# --- .NET ---
+bin/
+obj/
+.vs/
+*.user
+
+# --- Логи и рабочие файлы ---
+*.log
+Logs/
+Diagnostics/
+Extraction/
+Backup_*/
+zaza/
+nkr_boot.log
+
+# --- Не включать сторонние дамперы/скачанное в репозиторий ---
+Tools/Il2CppDumper/
+Tools/download/
+Tools/output/
+
+# --- ОС / IDE ---
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
